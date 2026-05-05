@@ -1,0 +1,1158 @@
+{
+  "nodes": [
+    "Larry Page",
+    "Google",
+    "Meta Platforms",
+    "2004",
+    "Anthropic",
+    "Daniela Amodei",
+    "Jeff Bezos",
+    "D.E. Shaw",
+    "Microsoft",
+    "GitHub",
+    "2014",
+    "Elon Musk",
+    "xAI",
+    "Twitter",
+    "Amazon",
+    "OpenAI",
+    "Sam Altman",
+    "Tesla",
+    "2003",
+    "Redmond, Washington",
+    "eBay",
+    "2002",
+    "Apple",
+    "M1 chip",
+    "Andrew McCollum",
+    "NVIDIA",
+    "2023",
+    "2015",
+    "DeepMind",
+    "Mustafa Suleyman",
+    "iPhone",
+    "2007",
+    "AlphaFold",
+    "protein folding problem",
+    "The Washington Post",
+    "Tim Cook",
+    "Sequoia Capital",
+    "WhatsApp",
+    "Sundar Pichai",
+    "Confinity",
+    "PayPal",
+    "Dario Amodei",
+    "A100 GPU",
+    "GPT-3",
+    "OpenAI CEO",
+    "Jensen Huang",
+    "Sergey Brin",
+    "Alphabet Inc.",
+    "Andreessen Horowitz",
+    "2013",
+    "Steve Wozniak",
+    "$4 billion",
+    "Chris Malachowsky",
+    "X.com",
+    "X",
+    "Y Combinator",
+    "Stripe",
+    "Google Brain",
+    "Gemini AI model",
+    "Mark Zuckerberg",
+    "Facebook",
+    "Ilya Sutskever",
+    "SoftBank Group",
+    "WeWork",
+    "Marc Andreessen",
+    "CUDA",
+    "LinkedIn",
+    "Whole Foods Market",
+    "AI safety research",
+    "AlphaGo",
+    "world champion Go player",
+    "Menlo Park, California",
+    "Blue Origin",
+    "SpaceX",
+    "TensorFlow",
+    "$250 million",
+    "Alibaba",
+    "Alphabet",
+    "1994",
+    "2006",
+    "$300 million",
+    "2009",
+    "1972",
+    "Claude AI assistant",
+    "PyTorch",
+    "Chris Hughes",
+    "Stanford University",
+    "Demis Hassabis",
+    "Andy Jassy",
+    "California",
+    "2022",
+    "Google DeepMind",
+    "1976",
+    "Amazon CEO",
+    "Dropbox",
+    "Martin Eberhard",
+    "1999",
+    "2019",
+    "Azure",
+    "Curtis Priem",
+    "2010",
+    "United Kingdom",
+    "developing safe, beneficial AI systems",
+    "London",
+    "Uber",
+    "H100 GPU",
+    "Lyft",
+    "Ronald Wayne",
+    "Marc Tarpenning",
+    "Seattle, Washington",
+    "ARM Holdings",
+    "San Francisco, California",
+    "Dustin Moskovitz",
+    "1975",
+    "Autopilot",
+    "Steve Jobs",
+    "Alexa",
+    "Siri",
+    "$1.5 billion",
+    "Beats Electronics",
+    "LLaMA language model",
+    "virtual reality products",
+    "Bill Gates",
+    "Zip2",
+    "1995",
+    "Amazon Web Services",
+    "AI training",
+    "2021",
+    "GPT-4",
+    "Greg Brockman",
+    "Paul Allen",
+    "Mountain View, California",
+    "Shane Legg",
+    "Satya Nadella",
+    "1993",
+    "ChatGPT",
+    "1998",
+    "$1 trillion",
+    "OpenAI board",
+    "Instagram",
+    "YouTube",
+    "Eric Schmidt",
+    "Reality Labs",
+    "2011",
+    "Grok AI assistant",
+    "Austin, Texas",
+    "Wojciech Zaremba",
+    "Model S",
+    "Santa Clara",
+    "Airbnb",
+    "Eduardo Saverin",
+    "Ben Horowitz",
+    "2020",
+    "2018",
+    "Don Valentine",
+    "Cupertino, California",
+    "New York"
+  ],
+  "edges": [
+    {
+      "source": "Larry Page",
+      "target": "Google",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Larry Page",
+      "target": "Google",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Larry Page",
+      "target": "Alphabet Inc.",
+      "relation": "CREATED"
+    },
+    {
+      "source": "Google",
+      "target": "2014",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "Google",
+      "target": "DeepMind",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Google",
+      "target": "2023",
+      "relation": "RELEASED_IN_YEAR"
+    },
+    {
+      "source": "Google",
+      "target": "Gemini AI model",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "Google",
+      "target": "TensorFlow",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Google",
+      "target": "$300 million",
+      "relation": "INVESTED_AMOUNT"
+    },
+    {
+      "source": "Google",
+      "target": "Stanford University",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Google",
+      "target": "2015",
+      "relation": "DEVELOPED_IN_YEAR"
+    },
+    {
+      "source": "Google",
+      "target": "Anthropic",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Google",
+      "target": "Mountain View, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Google",
+      "target": "1998",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Google",
+      "target": "Larry Page",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Google",
+      "target": "Sergey Brin",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "2004",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Andrew McCollum",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "WhatsApp",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Menlo Park, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "PyTorch",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Chris Hughes",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Dustin Moskovitz",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "LLaMA language model",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "virtual reality products",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Mark Zuckerberg",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Eduardo Saverin",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta Platforms",
+      "target": "Instagram",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Daniela Amodei",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Dario Amodei",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Anthropic",
+      "target": "AI safety research",
+      "relation": "FOCUS_ON"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Claude AI assistant",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Anthropic",
+      "target": "developing safe, beneficial AI systems",
+      "relation": "FOCUS_ON"
+    },
+    {
+      "source": "Anthropic",
+      "target": "San Francisco, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Anthropic",
+      "target": "2021",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Amazon",
+      "relation": "INVESTED_IN_BY"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "D.E. Shaw",
+      "relation": "LEFT"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "The Washington Post",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "Amazon CEO",
+      "relation": "STEPPED_DOWN_AS"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "Amazon",
+      "relation": "FOUNDED"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "Blue Origin",
+      "relation": "FOCUSED_ON"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "Andy Jassy",
+      "relation": "REPLACED_BY"
+    },
+    {
+      "source": "D.E. Shaw",
+      "target": "New York",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Microsoft",
+      "target": "GitHub",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Redmond, Washington",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Microsoft",
+      "target": "OpenAI",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Microsoft",
+      "target": "OpenAI",
+      "relation": "PARTNERED_WITH"
+    },
+    {
+      "source": "Microsoft",
+      "target": "LinkedIn",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Azure",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Microsoft",
+      "target": "1975",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Bill Gates",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Paul Allen",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "GitHub",
+      "target": "Microsoft",
+      "relation": "ACQUIRED_BY"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "xAI",
+      "relation": "FOUNDED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Twitter",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Twitter",
+      "relation": "RENAMED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "2022",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "OpenAI",
+      "relation": "COFOUNDED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "OpenAI",
+      "relation": "DEPARTED_FROM"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Tesla",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Tesla",
+      "relation": "CHAIRMAN_OF"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Tesla",
+      "relation": "JOINED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "SpaceX",
+      "relation": "FOUNDED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "OpenAI board",
+      "relation": "DEPARTED_FROM"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Zip2",
+      "relation": "FOUNDED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "X.com",
+      "relation": "FOUNDED"
+    },
+    {
+      "source": "xAI",
+      "target": "2023",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "xAI",
+      "target": "Grok AI assistant",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Twitter",
+      "target": "X",
+      "relation": "RENAMED_TO"
+    },
+    {
+      "source": "Twitter",
+      "target": "2022",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "Amazon",
+      "target": "Anthropic",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Amazon",
+      "target": "$4 billion",
+      "relation": "INVESTED_AMOUNT"
+    },
+    {
+      "source": "Amazon",
+      "target": "$4 billion",
+      "relation": "INVESTMENT_AMOUNT"
+    },
+    {
+      "source": "Amazon",
+      "target": "1994",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Amazon",
+      "target": "Seattle, Washington",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Amazon",
+      "target": "Whole Foods Market",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Amazon",
+      "target": "Alexa",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Amazon",
+      "target": "Jeff Bezos",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Sam Altman",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "2015",
+      "relation": "COFOUNDED_IN_YEAR"
+    },
+    {
+      "source": "OpenAI",
+      "target": "2015",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "OpenAI",
+      "target": "GPT-3",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Microsoft",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Ilya Sutskever",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "San Francisco, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "OpenAI",
+      "target": "GPT-4",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Greg Brockman",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Elon Musk",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "ChatGPT",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Wojciech Zaremba",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "2018",
+      "relation": "DEPARTED_IN_YEAR"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "OpenAI CEO",
+      "relation": "OUSTED_AS"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "OpenAI CEO",
+      "relation": "REINSTATED_AS"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "OpenAI",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "OpenAI",
+      "relation": "COFOUNDED"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "Y Combinator",
+      "relation": "PRESIDENT_OF"
+    },
+    {
+      "source": "Tesla",
+      "target": "2003",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Tesla",
+      "target": "2004",
+      "relation": "JOINED_IN_YEAR"
+    },
+    {
+      "source": "Tesla",
+      "target": "Martin Eberhard",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Tesla",
+      "target": "Marc Tarpenning",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Tesla",
+      "target": "Autopilot",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Tesla",
+      "target": "Austin, Texas",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Tesla",
+      "target": "Model S",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "eBay",
+      "target": "2002",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "Apple",
+      "target": "M1 chip",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Apple",
+      "target": "iPhone",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "Apple",
+      "target": "Steve Wozniak",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Apple",
+      "target": "1976",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Apple",
+      "target": "Ronald Wayne",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Apple",
+      "target": "Steve Jobs",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Apple",
+      "target": "Siri",
+      "relation": "LAUNCHED"
+    },
+    {
+      "source": "Apple",
+      "target": "Beats Electronics",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Apple",
+      "target": "Cupertino, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "M1 chip",
+      "target": "2020",
+      "relation": "DEVELOPED_IN_YEAR"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "2023",
+      "relation": "MARKET_CAPITALIZATION_YEAR"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "A100 GPU",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Chris Malachowsky",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "CUDA",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Curtis Priem",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "H100 GPU",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "1993",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "$1 trillion",
+      "relation": "HAS_MARKET_CAPITALIZATION"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Santa Clara",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Jensen Huang",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "DeepMind",
+      "target": "Mustafa Suleyman",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "DeepMind",
+      "target": "Google Brain",
+      "relation": "MERGED_WITH"
+    },
+    {
+      "source": "DeepMind",
+      "target": "AlphaFold",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "DeepMind",
+      "target": "Demis Hassabis",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "DeepMind",
+      "target": "Google DeepMind",
+      "relation": "NOW_PART_OF"
+    },
+    {
+      "source": "DeepMind",
+      "target": "2014",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "DeepMind",
+      "target": "2010",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "DeepMind",
+      "target": "United Kingdom",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "DeepMind",
+      "target": "London",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "DeepMind",
+      "target": "Shane Legg",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "DeepMind",
+      "target": "2023",
+      "relation": "MERGED_IN_YEAR"
+    },
+    {
+      "source": "DeepMind",
+      "target": "AlphaGo",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "iPhone",
+      "target": "2007",
+      "relation": "RELEASED_IN_YEAR"
+    },
+    {
+      "source": "AlphaFold",
+      "target": "protein folding problem",
+      "relation": "SOLVED"
+    },
+    {
+      "source": "The Washington Post",
+      "target": "2013",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "The Washington Post",
+      "target": "$250 million",
+      "relation": "ACQUIRED_FOR"
+    },
+    {
+      "source": "Tim Cook",
+      "target": "Apple",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "WhatsApp",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "1972",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "Apple",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "OpenAI",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "Google",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "Instagram",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "YouTube",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "Don Valentine",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Sundar Pichai",
+      "target": "Google",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Sundar Pichai",
+      "target": "2015",
+      "relation": "BECAME_CEO_IN_YEAR"
+    },
+    {
+      "source": "Sundar Pichai",
+      "target": "Alphabet",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Sundar Pichai",
+      "target": "2019",
+      "relation": "BECAME_CEO_IN_YEAR"
+    },
+    {
+      "source": "Confinity",
+      "target": "PayPal",
+      "relation": "FORMED"
+    },
+    {
+      "source": "PayPal",
+      "target": "$1.5 billion",
+      "relation": "ACQUIRED_FOR"
+    },
+    {
+      "source": "PayPal",
+      "target": "eBay",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Dario Amodei",
+      "target": "Anthropic",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "A100 GPU",
+      "target": "AI training",
+      "relation": "USED_FOR"
+    },
+    {
+      "source": "Jensen Huang",
+      "target": "NVIDIA",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Sergey Brin",
+      "target": "Alphabet Inc.",
+      "relation": "CREATED"
+    },
+    {
+      "source": "Sergey Brin",
+      "target": "Google",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Sergey Brin",
+      "target": "Google",
+      "relation": "PRESIDENT_OF"
+    },
+    {
+      "source": "Alphabet Inc.",
+      "target": "Google",
+      "relation": "PARENT_COMPANY_OF"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "GitHub",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "Facebook",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "Marc Andreessen",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "Twitter",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "2009",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "Lyft",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Andreessen Horowitz",
+      "target": "Ben Horowitz",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "X.com",
+      "target": "Confinity",
+      "relation": "MERGED_WITH"
+    },
+    {
+      "source": "X.com",
+      "target": "1999",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Y Combinator",
+      "target": "Stripe",
+      "relation": "FUNDED_COMPANIES"
+    },
+    {
+      "source": "Y Combinator",
+      "target": "Dropbox",
+      "relation": "FUNDED_COMPANIES"
+    },
+    {
+      "source": "Y Combinator",
+      "target": "Airbnb",
+      "relation": "FUNDED_COMPANIES"
+    },
+    {
+      "source": "Mark Zuckerberg",
+      "target": "Meta Platforms",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "SoftBank Group",
+      "target": "WeWork",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "SoftBank Group",
+      "target": "Alibaba",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "SoftBank Group",
+      "target": "Uber",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "SoftBank Group",
+      "target": "ARM Holdings",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "CUDA",
+      "target": "2006",
+      "relation": "DEVELOPED_IN_YEAR"
+    },
+    {
+      "source": "LinkedIn",
+      "target": "Microsoft",
+      "relation": "ACQUIRED_BY"
+    },
+    {
+      "source": "Whole Foods Market",
+      "target": "Amazon",
+      "relation": "ACQUIRED_BY"
+    },
+    {
+      "source": "AlphaGo",
+      "target": "world champion Go player",
+      "relation": "DEFEATED"
+    },
+    {
+      "source": "Blue Origin",
+      "target": "SpaceX",
+      "relation": "COMPETES_WITH"
+    },
+    {
+      "source": "SpaceX",
+      "target": "2002",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Demis Hassabis",
+      "target": "DeepMind",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Andy Jassy",
+      "target": "Amazon",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "H100 GPU",
+      "target": "2022",
+      "relation": "RELEASED_IN_YEAR"
+    },
+    {
+      "source": "Alexa",
+      "target": "2014",
+      "relation": "LAUNCHED_IN_YEAR"
+    },
+    {
+      "source": "Siri",
+      "target": "2011",
+      "relation": "LAUNCHED_IN_YEAR"
+    },
+    {
+      "source": "Beats Electronics",
+      "target": "2014",
+      "relation": "ACQUIRED_IN_YEAR"
+    },
+    {
+      "source": "Zip2",
+      "target": "1995",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Amazon Web Services",
+      "target": "Amazon",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Amazon Web Services",
+      "target": "2006",
+      "relation": "FOUNDED_IN_YEAR"
+    },
+    {
+      "source": "Satya Nadella",
+      "target": "Microsoft",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Eric Schmidt",
+      "target": "Google",
+      "relation": "CEO_OF"
+    },
+    {
+      "source": "Reality Labs",
+      "target": "Meta Platforms",
+      "relation": "PARTNERED_WITH"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "stats": {
+    "graph_nodes": 157,
+    "graph_edges": 199,
+    "total_triples": 199,
+    "extraction_time_seconds": 108.71
+  },
+  "results": [
+    {
+      "id": 1,
+      "question": "Who founded OpenAI?",
+      "flat_rag_answer": "OpenAI was founded by Sam Altman, Greg Brockman, Ilya Sutskever, Elon Musk, and Wojciech Zaremba.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "OpenAI was founded by Ilya Sutskever, Sam Altman, Elon Musk, Wojciech Zaremba, and Greg Brockman.",
+      "graphrag_triples": 54,
+      "graphrag_nodes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Who is the CEO of Microsoft?",
+      "flat_rag_answer": "Satya Nadella",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Satya Nadella",
+      "graphrag_triples": 31,
+      "graphrag_nodes": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Where is Apple headquartered?",
+      "flat_rag_answer": "Apple is headquartered in Cupertino, California at Apple Park.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Apple HEADQUARTERED IN Cupertino, California.",
+      "graphrag_triples": 22,
+      "graphrag_nodes": [
+        "Apple"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "What did Google acquire in 2014?",
+      "flat_rag_answer": "Google acquired DeepMind in 2014 for approximately $500 million.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Google acquired DeepMind in 2014.",
+      "graphrag_triples": 64,
+      "graphrag_nodes": [
+        "Google",
+        "2014"
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Who founded Meta (Facebook)?",
+      "flat_rag_answer": "Mark Zuckerberg, Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Meta Platforms was founded by Andrew McCollum, Dustin Moskovitz, Mark Zuckerberg, Eduardo Saverin, and Chris Hughes.",
+      "graphrag_triples": 24,
+      "graphrag_nodes": [
+        "Meta Platforms",
+        "Facebook"
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Which company invested in both OpenAI and Anthropic?",
+      "flat_rag_answer": "Not found in knowledge base.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Amazon",
+      "graphrag_triples": 93,
+      "graphrag_nodes": [
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Who cofounded a company with Elon Musk and later became its CEO?",
+      "flat_rag_answer": "Not found in knowledge base.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Sam Altman COFOUNDED OpenAI with Elon Musk and later became its CEO.",
+      "graphrag_triples": 49,
+      "graphrag_nodes": [
+        "Elon Musk"
+      ]
+    },
+    {
+      "id": 8,
+      "question": "What AI framework was developed by the company that acquired Instagram?",
+      "flat_rag_answer": "PyTorch.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "LLaMA language model",
+      "graphrag_triples": 22,
+      "graphrag_nodes": [
+        "Instagram"
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Which company's CEO also leads the parent company Alphabet?",
+      "flat_rag_answer": "Sundar Pichai is the CEO of both Google and its parent company Alphabet.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Sundar Pichai CEO OF Alphabet.",
+      "graphrag_triples": 10,
+      "graphrag_nodes": [
+        "OpenAI CEO",
+        "Alphabet"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "What GPU company's chips are used to train large language models?",
+      "flat_rag_answer": "NVIDIA",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Not found in knowledge base.",
+      "graphrag_triples": 13,
+      "graphrag_nodes": [
+        "A100 GPU"
+      ]
+    },
+    {
+      "id": 11,
+      "question": "What do OpenAI and Anthropic have in common regarding their founders?",
+      "flat_rag_answer": "Both OpenAI and Anthropic were founded by individuals who previously worked at OpenAI, specifically Anthropic was founded by Dario Amodei and Daniela Amodei, who are former OpenAI employees.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Both OpenAI and Anthropic have founders who are involved in the field of artificial intelligence, and both organizations have emphasized research on AI safety.",
+      "graphrag_triples": 93,
+      "graphrag_nodes": [
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Which tech companies are headquartered in San Francisco?",
+      "flat_rag_answer": "Not found in knowledge base.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Not found in knowledge base.",
+      "graphrag_triples": 31,
+      "graphrag_nodes": [
+        "San Francisco, California"
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Who left OpenAI to found Anthropic?",
+      "flat_rag_answer": "Dario Amodei and Daniela Amodei, and other former OpenAI employees.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Not found in knowledge base.",
+      "graphrag_triples": 93,
+      "graphrag_nodes": [
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "What companies has Elon Musk founded or cofounded?",
+      "flat_rag_answer": "Elon Musk cofounded Zip2, X.com (which merged to form PayPal), founded SpaceX, and founded xAI.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Elon Musk founded or cofounded the following companies:\n- OpenAI\n- xAI\n- SpaceX\n- Tesla\n- Zip2\n- X.com",
+      "graphrag_triples": 49,
+      "graphrag_nodes": [
+        "Elon Musk"
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Which venture capital firm invested in both Apple and Google?",
+      "flat_rag_answer": "Sequoia Capital",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Sequoia Capital",
+      "graphrag_triples": 75,
+      "graphrag_nodes": [
+        "Apple",
+        "Google"
+      ]
+    },
+    {
+      "id": 16,
+      "question": "What is the connection between Microsoft and the GPT-4 model in Bing?",
+      "flat_rag_answer": "Microsoft partnered with OpenAI to integrate GPT-4 into the Bing search engine in 2023.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Not found in knowledge base.",
+      "graphrag_triples": 31,
+      "graphrag_nodes": [
+        "Microsoft",
+        "GPT-4"
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Who founded DeepMind and what major problem did their system solve?",
+      "flat_rag_answer": "DeepMind was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman. Their system AlphaFold solved the protein folding problem.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "DeepMind was founded by Demis Hassabis, Mustafa Suleyman, and Shane Legg. Their system, AlphaFold, solved the protein folding problem.",
+      "graphrag_triples": 40,
+      "graphrag_nodes": [
+        "DeepMind"
+      ]
+    },
+    {
+      "id": 18,
+      "question": "What is the relationship between Amazon and Anthropic?",
+      "flat_rag_answer": "Amazon invested $4 billion in Anthropic in 2023.",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Amazon INVESTED IN Anthropic and Amazon INVESTMENT AMOUNT is $4 billion.",
+      "graphrag_triples": 50,
+      "graphrag_nodes": [
+        "Amazon",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Which company developed both PyTorch and the LLaMA language model?",
+      "flat_rag_answer": "Meta Platforms",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "Meta Platforms",
+      "graphrag_triples": 14,
+      "graphrag_nodes": [
+        "PyTorch",
+        "LLaMA language model"
+      ]
+    },
+    {
+      "id": 20,
+      "question": "What company did Google acquire that later developed AlphaGo?",
+      "flat_rag_answer": "DeepMind",
+      "flat_rag_chunks": 3,
+      "graphrag_answer": "DeepMind",
+      "graphrag_triples": 63,
+      "graphrag_nodes": [
+        "Google",
+        "AlphaGo"
+      ]
+    }
+  ]
+}
